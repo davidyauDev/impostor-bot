@@ -1,0 +1,34 @@
+{
+  "Comida": [
+    "Pizza", "Hamburguesa", "Tacos", "Sushi", "Empanada", "Helado", "Chocolate", "Paella", "Ensalada", "Sopa",
+    "Pan", "Queso", "Huevo", "Arroz", "Pollo", "Palomitas", "Galleta", "Pastel", "Espaguetis", "Hot dog"
+  ],
+  "Frutas y verduras": [
+    "Manzana", "Plátano", "Fresa", "Sandía", "Piña", "Uva", "Naranja", "Limón", "Mango", "Cereza",
+    "Zanahoria", "Tomate", "Papa", "Cebolla", "Lechuga", "Aguacate", "Coco", "Pera", "Kiwi", "Brócoli"
+  ],
+  "Animales": [
+    "Perro", "Gato", "León", "Elefante", "Jirafa", "Tiburón", "Delfín", "Águila", "Serpiente", "Mono",
+    "Caballo", "Vaca", "Pingüino", "Tortuga", "Conejo", "Oso", "Cocodrilo", "Búho", "Abeja", "Pulpo"
+  ],
+  "Lugares": [
+    "Playa", "Hospital", "Escuela", "Aeropuerto", "Cine", "Biblioteca", "Gimnasio", "Restaurante", "Supermercado", "Iglesia",
+    "Estadio", "Museo", "Zoológico", "Cárcel", "Parque", "Discoteca", "Banco", "Montaña", "Hotel", "Circo"
+  ],
+  "Profesiones": [
+    "Médico", "Bombero", "Policía", "Profesor", "Cocinero", "Piloto", "Astronauta", "Dentista", "Abogado", "Carpintero",
+    "Peluquero", "Veterinario", "Mecánico", "Periodista", "Futbolista", "Cantante", "Payaso", "Detective", "Panadero", "Granjero"
+  ],
+  "Objetos": [
+    "Teléfono", "Reloj", "Paraguas", "Llave", "Espejo", "Lámpara", "Silla", "Cama", "Mochila", "Tijeras",
+    "Martillo", "Cepillo de dientes", "Televisor", "Almohada", "Lentes", "Billetera", "Vela", "Escoba", "Computadora", "Cuchara"
+  ],
+  "Deportes": [
+    "Fútbol", "Básquetbol", "Tenis", "Natación", "Boxeo", "Voleibol", "Béisbol", "Golf", "Ciclismo", "Ajedrez",
+    "Surf", "Esquí", "Karate", "Atletismo", "Patinaje", "Rugby", "Ping pong", "Bolos", "Escalada", "Gimnasia"
+  ],
+  "Transporte": [
+    "Avión", "Barco", "Tren", "Bicicleta", "Moto", "Autobús", "Taxi", "Helicóptero", "Submarino", "Cohete",
+    "Camión", "Patineta", "Globo aerostático", "Metro", "Ambulancia", "Tractor", "Yate", "Teleférico", "Auto", "Canoa"
+  ]
+}
